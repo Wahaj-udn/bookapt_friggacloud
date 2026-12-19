@@ -262,13 +262,24 @@ All tests run against an isolated `mongodb-memory-server` instance and cover `sl
 
 ## Screenshots & Demonstration
 
-> Replace the placeholders below with screenshots or a short screen recording GIF/video of your running app before final submission.
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/0e7a70eb-e8c4-4577-84b5-d8faabac0f13" />
 
 - **Dashboard:** `![Dashboard](docs/screenshots/dashboard.png)` — Saved providers, recent bookings, and Google Calendar connection status.
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/c625f6a1-70e4-409d-90a9-7543c14a9f01" />
+
 - **New Booking Form:** `![New Booking](docs/screenshots/new-booking.png)` — Preferred/fallback time selection, duration, instructions, and calendar window.
+
+  <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/55fa978e-7bee-40f1-8e3e-a3c07398cf58" />
+
 - **Live AI Call Monitor:** `![Live Call](docs/screenshots/live-call.png)` — Real-time animated waveform and automatic status polling.
+
+  <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/f3f061b5-36b0-4c31-af14-fe8ecfb861bd" />
+
 - **Booking Results & Transcript:** `![Results](docs/screenshots/results.png)` — Outcome badge, confirmed slot / hold-approval controls, prose summary, and collapsible call transcript.
-- **Bridge Terminal Demo:** `![Bridge Logs](docs/screenshots/bridge-logs.png)` — Live timestamped `agent>` and `user>` conversation logs during an active call.
+
+  <img width="1627" height="967" alt="image" src="https://github.com/user-attachments/assets/5245d2a5-683b-4f2b-9345-b7490b3a9e6c" />
+
+- **Google Calendar integration:**  — Updated google calendar according to the appointment timings
 
 ---
 
