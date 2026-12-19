@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Build output
+client/dist/
+
+# Environment & secrets
+.env
+*.env.local
+
+# Runtime call artifacts & recordings
+voxlayer_data/
+
+# Local reference & scratch files
+bookapt_python_version/
+BookAppt.ai → MERN Port — Proposal & Build Plan.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+*.pyc
+
