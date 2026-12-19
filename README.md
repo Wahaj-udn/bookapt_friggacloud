@@ -4,7 +4,6 @@
 
 > **Demo & Submission Links**
 > - **GitHub Repository:** https://github.com/Wahaj-udn/bookapt_friggacloud
-> - **Live Demo / Walkthrough Video:** `<add-demo-video-link>`
 
 ---
 
