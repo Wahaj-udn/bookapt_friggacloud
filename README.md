@@ -3,7 +3,7 @@
 **BookApt.ai** is an AI-powered appointment booking web application built on the **MERN stack** (`MongoDB`, `Express`, `React`, `Node.js`). It places real outbound phone calls to service providers (doctors, salons, mechanics, barbers, dentists, and more), negotiates available appointment times in real time using **Gemini Live** over **Twilio Media Streams**, checks conflicts against your **Google Calendar**, and delivers structured post-call summaries and WhatsApp notifications.
 
 > **Demo & Submission Links**
-> - **GitHub Repository:** `https://github.com/<your-username>/<your-repo>`
+> - **GitHub Repository:** https://github.com/Wahaj-udn/bookapt_friggacloud
 > - **Live Demo / Walkthrough Video:** `<add-demo-video-link>`
 
 ---
@@ -146,8 +146,8 @@ new -> in_call -> booked / no_availability / declined / wrong_number / voicemail
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/Wahaj-udn/bookapt_friggacloud.git
+cd bookapt_friggacloud
 ```
 
 ### 2. Install backend and frontend dependencies
